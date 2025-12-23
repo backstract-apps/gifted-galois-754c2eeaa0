@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: gifted-galois-754c2eeaa0-srv
+spec:
+  selector:
+    app: gifted-galois-754c2eeaa0
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
